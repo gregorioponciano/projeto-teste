@@ -1,0 +1,14 @@
+body {
+     background-color: rgb(52, 41, 41);
+     color: white;
+    
+     border-bottom: 1px solid white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a {
+    color: white;
+}
