@@ -14,7 +14,7 @@
 
 ## 📝 Sobre o Projeto
 
-Este repositório funciona como meu **Sandbox (caixa de areia)** pessoal. O objetivo principal aqui não é construir um produto final, mas sim realizar provas de conceito (PoC) de forma isolada e segura antes de levá-las para projetos de produção como o **MarioBET**.
+Este repositório funciona como meu **Sandbox (caixa de areia)** pessoal. O objetivo principal aqui não é construir um produto final, mas sim realizar provas de conceito (PoC) de forma isolada e segura antes de levá-las para projetos de produção.
 
 ### 🔬 O que eu testo aqui?
 
